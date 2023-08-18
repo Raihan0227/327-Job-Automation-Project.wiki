@@ -1,4 +1,4 @@
-**Date/Location: **17-August-2023 at 10:30pm in Google Meet
+**Date/Location:** 17-August-2023 at 10:30pm in Google Meet
 **Information Updates/Reminders**
 **=============================**
 
