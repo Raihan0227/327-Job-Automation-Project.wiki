@@ -1,12 +1,14 @@
 **Date/Location:** 17-August-2023 at 10:30pm in Google Meet 
 
 **Information Updates/Reminders**
+
 **=============================**
 
 * The next 6-8 weeks, we are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
 
 **Decisions Needed**
+
 **================**
 
 * Decision about the programming language that the team will use
@@ -15,6 +17,7 @@ in the project.
 the team will use in the project.
 
 **General Items**
+
 **=============**
 
 * Need a Trello board created for this project and team. Actions
