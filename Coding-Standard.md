@@ -3,9 +3,9 @@
 Consistency indentation improves readability and helps in understanding structure and flow of    code. in the example below, I used 4 spaces for each level of indentation.
 
 Code example: <br>
-def calculate_sum(a, b): <br>
-    result = a + b <br>
-    return result 
+    def calculate_sum(a, b):
+        result = a + b
+        return result
 
 # Descriptive Variable and Function Names
 
