@@ -1,4 +1,4 @@
-**Consistent Indentation**
+# Consistent Indentation
 
 Consistency indentation improves readability and helps in understanding structure and flow of    code. in the example below, I used 4 spaces for each level of indentation.
 
@@ -7,38 +7,38 @@ def calculate_sum(a, b):
     result = a + b
     return result
 
-**Descriptive Variable and Function Names**
+# Descriptive Variable and Function Names
 
 Choosing meaningful and descriptive names makes your code more readable and self-explanatory.
 
-# Bad example
+Bad example:
 x = 10
 y = 5
 z = x + y
 
-# Good example
+Good example:
 num1 = 10
 num2 = 5
 sum_of_numbers = num1 + num2
 
-**Modularity and Reusability**
+# Modularity and Reusability
 
 Breaking down the code into modular components or functions promotes code reusability and makes it easier to maintain and debug. 
 
 Code example:
 
 def clean_data(data):
-    # Code to clean and transform data
+    "#" Code to clean and transform data
 
 def perform_calculations(data):
-    # Code to perform calculations
+    "#" Code to perform calculations
 
-**Error Handling and Exception Handling**
+# Error Handling and Exception Handling
 
 Implementing proper error handling and exception handling mechanisms ensures that the program gracefully handles unexpected situations and provides meaningful error messages to users.
 
 Code example:
-# Bad example
+Bad example:
 def divide(a, b):
     try:
         result = a / b
@@ -46,7 +46,7 @@ def divide(a, b):
     except:
         return None
 
-# Good example
+Good example:
 def divide(a, b):
     try:
         result = a / b
