@@ -1,4 +1,4 @@
-# Expanded Use Case 1:
+### Expanded Use Case 1:
 **Actor:** User
 **Description:** The user registers an account with the system by providing their name, email, password, and other personal details.
 **Exception:** If the user enters invalid or incomplete information, the system will display an error message and ask the user to correct their input.
